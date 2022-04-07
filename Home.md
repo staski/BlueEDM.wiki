@@ -8,4 +8,4 @@ ATTENTION: This app is completely useless without the following:
 
 * A cable connecting the BTLE adapter to EDMs serial interface
 
-See https://venusflytrap23858770.wordpress.com/ for more details
+See https://fly.venus-flytrap.de/BlueEDM for more details
